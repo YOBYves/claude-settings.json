@@ -1,6 +1,6 @@
 # claude-settings.json
 
-Configuration Claude Code partagée : plugins **ECC** (`ecc@ecc`) et **Replica** (`replica-skill@replica-skill`), plus le skill **find-skills** (`.claude/skills/find-skills`).
+Configuration Claude Code partagée : plugins **ECC** (`ecc@ecc`) et **Replica** (`replica-skill@replica-skill`), plus les skills **find-skills** (`.claude/skills/find-skills`) et **free-llm-apis** (`.claude/skills/free-llm-apis`, liste des API LLM gratuites, issu de [nejib1/Free-LLM](https://github.com/nejib1/Free-LLM) sous licence MIT, version auditée `fa78289`).
 
 ## Utilisation
 

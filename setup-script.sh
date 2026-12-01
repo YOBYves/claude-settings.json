@@ -12,3 +12,6 @@ rm -rf /tmp/ecc-src && git clone --depth 1 https://github.com/affaan-m/ECC /tmp/
 
 # Skill find-skills (vercel-labs)
 mkdir -p ~/.claude/skills/find-skills && curl -fsSL https://raw.githubusercontent.com/vercel-labs/skills/main/skills/find-skills/SKILL.md -o ~/.claude/skills/find-skills/SKILL.md || true
+
+# Skill free-llm-apis (nejib1/Free-LLM, MIT) — figé sur le commit audité fa78289
+mkdir -p ~/.claude/skills/free-llm-apis && curl -fsSL https://raw.githubusercontent.com/nejib1/Free-LLM/fa7828953ba6a4f048a618d803ed362f8d49a0e0/skills/free-llm-apis/SKILL.md -o ~/.claude/skills/free-llm-apis/SKILL.md || true
