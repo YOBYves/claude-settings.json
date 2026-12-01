@@ -1,4 +1,8 @@
 #!/bin/bash
+# SOURCE UNIQUE du Setup script de l'environnement cloud Claude Code.
+# L'environnement ne contient qu'un petit lanceur qui télécharge et exécute ce fichier
+# depuis la branche main : toute modification poussée ici s'applique aux nouvelles sessions.
+
 # Install GitHub Spec Kit (specify CLI)
 export PATH="$HOME/.local/bin:/opt/node22/bin:$PATH"
 command -v uv >/dev/null || pip install -q uv
@@ -46,6 +50,10 @@ claude plugin install ecc@ecc --config hooks_enabled=true --config hook_profile=
 for d in ~/.claude/plugins/cache/ecc/ecc/*/; do
   (cd "$d" && npm ci --omit=dev --ignore-scripts --no-audit --no-fund) || true
 done
+
+# Règles communes ECC
+rm -rf /tmp/ecc-src && git clone -q --depth 1 https://github.com/affaan-m/ECC /tmp/ecc-src \
+  && mkdir -p ~/.claude/rules/ecc && cp -R /tmp/ecc-src/rules/common ~/.claude/rules/ecc/ || true
 
 # Skill free-llm-apis (nejib1/Free-LLM, MIT) - fige sur le commit audite fa78289
 FL=https://raw.githubusercontent.com/nejib1/Free-LLM/fa7828953ba6a4f048a618d803ed362f8d49a0e0
